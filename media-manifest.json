@@ -1,96 +1,79 @@
 {
   "project": "PROMEDIA x QATAR CHARITY — ATHAR (أَثَر) Interactive Digital Presentation",
-  "generatedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "nanoBananaStatus": "HTTP 429 RESOURCE_EXHAUSTED (quota reset ~54m at generation time); authentic real-world open-license documentary & location photography sourced via Wikimedia/Wikipedia REST API as high-resolution local assets.",
   "assets": [
     {
       "name": "ProMedia Official Logo (Transparent PNG)",
-      "program": "ProMedia",
-      "type": "logo",
+      "section": "01 Opening, 02 ProMedia Intro, 14 Closing",
+      "origin": "original_official",
       "sourceUrl": "https://k3ab-dayr-qatar.vercel.app/assets/brand/promedia_logo.png",
       "localPath": "assets/logos/promedia-logo.png",
-      "playbackMethod": "Static <img>",
-      "status": "verified_local"
-    },
-    {
-      "name": "ProMedia Official Logo (User Supplied)",
-      "program": "ProMedia",
-      "type": "logo",
-      "sourceUrl": "User uploaded asset (media_1797432292364_ea497950.jpg)",
-      "localPath": "assets/logos/promedia-logo-uploaded.jpg",
-      "playbackMethod": "Static <img>",
       "status": "verified_local"
     },
     {
       "name": "Qatar Charity Official Logo (High-Res Transparent White)",
-      "program": "Qatar Charity",
-      "type": "logo",
+      "section": "01 Opening, 09 Why Qatar Charity, 14 Closing",
+      "origin": "original_official",
       "sourceUrl": "https://www.qcharity.org/Content/images/qc-logo.png",
       "localPath": "assets/logos/qatar-charity-logo-white.png",
-      "playbackMethod": "Static <img> (dark surfaces)",
-      "status": "verified_local_official"
+      "status": "verified_local"
     },
     {
-      "name": "Qatar Charity Official Logo (Ultra-HD Color)",
-      "program": "Qatar Charity",
-      "type": "logo",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Qatar_Charity_Logo.jpg",
-      "localPath": "assets/logos/qatar-charity-logo-color.jpg",
-      "playbackMethod": "Static <img> (light plaques)",
-      "status": "verified_local_official"
-    },
-    {
-      "name": "ProMedia Official Showreel",
-      "program": "ProMedia",
-      "type": "video/mp4",
-      "sourceUrl": "User uploaded asset (WhatsApp_Video_2026-12-15_at_12.25.50_AM.mp4)",
+      "name": "ProMedia Official Promotional Showreel",
+      "section": "01 Opening (Embedded 16:9 Cinema Video Player)",
+      "origin": "user_supplied_official",
+      "sourceUrl": "WhatsApp_Video_2026-12-15_at_12.25.50_AM.mp4",
       "localPath": "assets/media/promedia-showreel.mp4",
-      "playbackMethod": "Custom HTML5 <video> Player (Independent Instance #1)",
       "status": "verified_local_playable"
     },
     {
       "name": "K3AB DAYR Official Production Promo Video",
-      "program": "K3AB DAYR (كعب داير)",
-      "type": "video/mp4",
+      "section": "03 K3AB DAYR Portfolio (Independent HTML5 Player)",
+      "origin": "original_official",
       "sourceUrl": "https://k3ab-dayr-qatar.vercel.app/assets/video/promedia_promo.mp4",
       "localPath": "assets/media/k3ab-dayr-promo.mp4",
-      "playbackMethod": "Custom HTML5 <video> Player (Independent Instance #2)",
       "status": "verified_local_playable"
     },
     {
-      "name": "K3AB DAYR Official Identity & Presenters Photography",
-      "program": "K3AB DAYR (كعب داير)",
-      "type": "image/jpeg",
+      "name": "K3AB DAYR Official Identity, Presenters & Season Photography",
+      "section": "03 K3AB DAYR, 05 The Zozat",
+      "origin": "original_official",
       "sourceUrl": "https://k3ab-dayr-qatar.vercel.app/assets/",
-      "localPath": "assets/images/k3ab-dayr/ (logo, mazen, moaz, elhagan, turkey_1..4, europe_1..4)",
-      "playbackMethod": "Static <img> & Lightbox",
+      "localPath": "assets/images/k3ab-dayr/*",
       "status": "verified_local"
     },
     {
-      "name": "K3AB DAYR Turkey & Europe Instagram Reels (7 verified reels)",
-      "program": "K3AB DAYR (كعب داير)",
-      "type": "external_social_video",
-      "sourceUrl": "https://k3ab-dayr-qatar.vercel.app/#slide-05",
-      "localPath": "Linked externally with local official thumbnails",
-      "playbackMethod": "Verified Instagram Reel external links",
-      "status": "verified_external"
-    },
-    {
-      "name": "TABSOM Official Identity, Presenter, Stories & Press Assets",
-      "program": "TABSOM (تبسم)",
-      "type": "image/png & image/jpeg",
+      "name": "TABSOM Official Identity, Presenter Portrait, Stories, Press & Video Thumbnails",
+      "section": "04 Mohamed Elhagan, 06 TABSOM Portfolio",
+      "origin": "original_official",
       "sourceUrl": "https://tabsom-digital.vercel.app/assets/",
-      "localPath": "assets/images/tabsom/ (brand, mohamed-elhagan, about-hands, episodes/ep-p07..p14, press/*, thumbs/*)",
-      "playbackMethod": "Static <img> & Lightbox",
+      "localPath": "assets/images/tabsom/*",
       "status": "verified_local"
     },
     {
-      "name": "TABSOM Top Documented Episodes (Verified Facebook Videos)",
-      "program": "TABSOM (تبسم)",
-      "type": "external_embed_video",
-      "sourceUrl": "https://tabsom-digital.vercel.app/#ranking",
-      "localPath": "Local verified thumbnails in assets/images/tabsom/thumbs/",
-      "playbackMethod": "Independent Interactive Video Player with Facebook Video Embed & Direct Link Fallback (Instance #3)",
-      "status": "verified_external_embed"
+      "name": "ProMedia Supporting Film Production Photography (3 assets)",
+      "section": "01 Showreel Poster, 02 ProMedia Intro, 07 ProMedia Capabilities",
+      "origin": "wikimedia_open_documentary",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Film_crew | Camera_operator | Color_grading",
+      "localPath": "assets/images/promedia/{film-production,camera-operator,post-production}.jpg",
+      "status": "verified_local"
+    },
+    {
+      "name": "ATHAR 8 Humanitarian Theme Documentary Visuals (Illustrative)",
+      "section": "09 ATHAR Concept (8 Humanitarian Fields)",
+      "origin": "wikimedia_open_documentary",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Primary_education | Community_health_center | Water_well | Agriculture | Artisan | Public_housing | Handicraft | Community_development",
+      "localPath": "assets/images/athar/{education,healthcare,water,agriculture,empowerment,housing}/*.jpg",
+      "status": "verified_local"
+    },
+    {
+      "name": "ATHAR 7 Country Authentic Location Photography",
+      "section": "10 Interactive World Map Country Inspector",
+      "origin": "wikimedia_open_location",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Berat | Prizren | Stari_Most | Mogadishu | Ennedi_Plateau | Sundarbans | Damascus",
+      "localPath": "assets/images/athar/countries/{albania,kosovo,bosnia,somalia,chad,bangladesh,syria}.jpg",
+      "status": "verified_local"
     }
   ]
 }

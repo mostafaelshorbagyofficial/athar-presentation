@@ -146,17 +146,17 @@ document.addEventListener('DOMContentLoaded', () => {
     tabsomPlayer.setLocale(d.player, d.sec07.videos);
     worldMap.setLocale(d.sec11);
 
-    // Section 01 — Opening
+    // Section 01 — Opening + Embedded Showreel
     setText('s01Eyebrow', d.sec01.eyebrow);
     setText('s01PresentedBy', d.sec01.presentedBy);
     setText('s01PresentedFor', d.sec01.presentedFor);
     setText('s01Title', d.sec01.title);
     setText('s01Subtitle', d.sec01.subtitle);
     setText('s01CtaStart', d.sec01.ctaStart);
-    setText('s01CtaShowreel', d.sec01.ctaShowreel);
+    setText('s01Attribution', d.sec01.attribution);
     setText('s01Note', d.sec01.note);
 
-    // Section 02 — ProMedia Intro
+    // Section 02 — ProMedia Intro + Film Production Photo Strip
     setText('s02Kicker', d.sec02.kicker);
     setText('s02Title', d.sec02.title);
     setText('s02Lead1', d.sec02.lead1);
@@ -169,10 +169,15 @@ document.addEventListener('DOMContentLoaded', () => {
       </div>
     `).join('');
 
-    // Section 03 — Showreel
-    setText('s03Kicker', d.sec03.kicker);
-    setText('s03Title', d.sec03.title);
-    setText('s03Lead', d.sec03.lead);
+    const s02Strip = document.getElementById('s02PhotoStrip');
+    if (s02Strip) {
+      s02Strip.innerHTML = assets.promediaPhotos.map((src, i) => `
+        <div class="editorial-photo-card js-lightbox-trigger" data-src="${src}" data-caption="${d.sec02.photoCaptions[i]}">
+          <img src="${src}" alt="${d.sec02.photoCaptions[i]}" loading="lazy">
+          <div class="editorial-photo-caption">${d.sec02.photoCaptions[i]}</div>
+        </div>
+      `).join('');
+    }
 
     // Section 04 — K3AB DAYR
     setText('s04Kicker', d.sec04.kicker);
@@ -305,10 +310,19 @@ document.addEventListener('DOMContentLoaded', () => {
       </button>
     `).join('');
 
-    // Section 08 — ProMedia Capabilities
+    // Section 07 — ProMedia Capabilities + Supporting Photos
     setText('s08Kicker', d.sec08.kicker);
     setText('s08Title', d.sec08.title);
     setText('s08Lead', d.sec08.lead);
+    const s08Strip = document.getElementById('s08PhotoStrip');
+    if (s08Strip) {
+      s08Strip.innerHTML = [1, 2].map((idx) => `
+        <div class="editorial-photo-card js-lightbox-trigger" data-src="${assets.promediaPhotos[idx]}" data-caption="${d.sec02.photoCaptions[idx]}">
+          <img src="${assets.promediaPhotos[idx]}" alt="${d.sec02.photoCaptions[idx]}" loading="lazy">
+          <div class="editorial-photo-caption">${d.sec02.photoCaptions[idx]}</div>
+        </div>
+      `).join('');
+    }
     document.getElementById('s08Grid').innerHTML = d.sec08.items.map((item) => `
       <div class="ui-card">
         <div class="ui-card-num">${item.num}</div>
@@ -335,10 +349,11 @@ document.addEventListener('DOMContentLoaded', () => {
       </div>
     `).join('');
 
-    // Section 10 — Concept, Vision, Format & Why Qatar Charity
+    // Section 09 — Concept (8 Documentary Theme Cards), Vision, Format & Why Qatar Charity
     setText('s10Kicker', d.sec10.kicker);
     setText('s10Title', d.sec10.title);
     setText('s10Lead', d.sec10.lead);
+    setText('s10VisualDisclaimer', d.sec10.visualDisclaimer);
     setText('s10VisionTitle', d.sec10.visionTitle);
     setText('s10FormatTitle', d.sec10.formatTitle);
     setText('s10WhyQcTitle', d.sec10.whyQcTitle);
@@ -346,10 +361,14 @@ document.addEventListener('DOMContentLoaded', () => {
     setText('s10WhyQcNote', d.sec10.whyQcNote);
 
     document.getElementById('s10Fields').innerHTML = d.sec10.fields.map((f, i) => `
-      <div class="ui-card">
-        <div class="ui-card-icon"><i class="fa-solid ${assets.fieldIcons[i]}"></i></div>
-        <h3>${f.title}</h3>
-        <p>${f.desc}</p>
+      <div class="ui-card ui-card--photo">
+        <div class="ui-card-media js-lightbox-trigger" data-src="${assets.atharFieldPhotos[i]}" data-caption="${f.title} — ${f.desc}">
+          <img src="${assets.atharFieldPhotos[i]}" alt="${f.title}" loading="lazy">
+        </div>
+        <div class="ui-card-body">
+          <h3>${f.title}</h3>
+          <p>${f.desc}</p>
+        </div>
       </div>
     `).join('');
 

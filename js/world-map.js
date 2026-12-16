@@ -95,6 +95,7 @@ class AtharWorldMap {
 
     const activeCountry = d.countries.find((x) => x.id === this.activeId) || d.countries[0];
     const relatedEps = d.episodes.filter((ep) => ep.countryId === activeCountry.id);
+    const countryPhoto = window.ATHAR_ASSETS?.countryPhotos?.[activeCountry.id] || '';
 
     this.inspectorContainer.innerHTML = `
       <div>
@@ -105,6 +106,12 @@ class AtharWorldMap {
             </button>
           `).join('')}
         </div>
+
+        ${countryPhoto ? `
+          <div class="country-preview-photo js-lightbox-trigger" data-src="${countryPhoto}" data-caption="${activeCountry.name} — ${activeCountry.region}">
+            <img src="${countryPhoto}" alt="${activeCountry.name}" loading="lazy">
+          </div>
+        ` : ''}
 
         <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px;">
           <span class="case-tag" style="margin:0;">${activeCountry.region}</span>

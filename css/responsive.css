@@ -95,6 +95,8 @@
   .grid-3,
   .grid-4,
   .grid-5,
+  .editorial-photo-strip,
+  .editorial-photo-strip--2,
   .tabsom-playlist,
   .zozat-portraits-pair {
     grid-template-columns: 1fr;

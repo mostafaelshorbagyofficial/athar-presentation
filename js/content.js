@@ -14,13 +14,18 @@ window.ATHAR_ASSETS = {
   media: {
     showreel: {
       src: 'assets/media/promedia-showreel.mp4',
-      poster: 'assets/images/k3ab-dayr/europe_1.jpeg'
+      poster: 'assets/images/promedia/film-production.jpg'
     },
     k3abDayr: {
       src: 'assets/media/k3ab-dayr-promo.mp4',
       poster: 'assets/images/k3ab-dayr/turkey_1.jpeg'
     }
   },
+  promediaPhotos: [
+    'assets/images/promedia/film-production.jpg',
+    'assets/images/promedia/camera-operator.jpg',
+    'assets/images/promedia/post-production.jpg'
+  ],
   k3abGallery: [
     'assets/images/k3ab-dayr/turkey_1.jpeg',
     'assets/images/k3ab-dayr/turkey_2.jpeg',
@@ -59,6 +64,27 @@ window.ATHAR_ASSETS = {
     'assets/images/tabsom/press/akhbar-al-aan.jpg',
     'assets/images/tabsom/press/cairo-24.jpg'
   ],
+  // 8 ATHAR Humanitarian Theme Photos (Illustrative Documentary Visuals)
+  atharFieldPhotos: [
+    'assets/images/athar/education/classroom.jpg',
+    'assets/images/athar/healthcare/medical-center.jpg',
+    'assets/images/athar/water/clean-water.jpg',
+    'assets/images/athar/agriculture/farmers-field.jpg',
+    'assets/images/athar/empowerment/small-business.jpg',
+    'assets/images/athar/housing/residential-community.jpg',
+    'assets/images/athar/empowerment/skills-training.jpg',
+    'assets/images/athar/empowerment/community-development.jpg'
+  ],
+  // 7 Authentic Country Location Photos
+  countryPhotos: {
+    albania: 'assets/images/athar/countries/albania.jpg',
+    kosovo: 'assets/images/athar/countries/kosovo.jpg',
+    bosnia: 'assets/images/athar/countries/bosnia.jpg',
+    syria: 'assets/images/athar/countries/syria.jpg',
+    chad: 'assets/images/athar/countries/chad.jpg',
+    somalia: 'assets/images/athar/countries/somalia.jpg',
+    bangladesh: 'assets/images/athar/countries/bangladesh.jpg'
+  },
   countryCoords: {
     albania: { lat: 41.15, lon: 20.17, episodes: ['01', '02'] },
     kosovo: { lat: 42.60, lon: 20.90, episodes: ['03'] },
@@ -68,15 +94,5 @@ window.ATHAR_ASSETS = {
     somalia: { lat: 5.15, lon: 46.20, episodes: ['05', '06'] },
     bangladesh: { lat: 23.68, lon: 90.35, episodes: ['08'] }
   },
-  episodeAccents: ['#C8A355', '#3A8FA1', '#9C2449', '#4A826E', '#C8A355', '#3A8FA1', '#B86A42', '#4A826E', '#9C2449', '#C8A355'],
-  fieldIcons: [
-    'fa-graduation-cap',
-    'fa-heart-pulse',
-    'fa-droplet',
-    'fa-wheat-awn',
-    'fa-briefcase',
-    'fa-house-chimney',
-    'fa-hands-holding-child',
-    'fa-people-group'
-  ]
+  episodeAccents: ['#C8A355', '#3A8FA1', '#9C2449', '#4A826E', '#C8A355', '#3A8FA1', '#B86A42', '#4A826E', '#9C2449', '#C8A355']
 };

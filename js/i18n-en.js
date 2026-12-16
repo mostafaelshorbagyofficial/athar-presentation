@@ -11,19 +11,17 @@ window.I18N_EN = {
   },
   nav: {
     chapters: [
-      { id: 'sec-01', chapter: 'opening', label: 'Opening' },
+      { id: 'sec-01', chapter: 'opening', label: 'Opening & Showreel' },
       { id: 'sec-02', chapter: 'promedia', label: 'ProMedia' },
-      { id: 'sec-03', chapter: 'showreel', label: 'Showreel' },
-      { id: 'sec-04', chapter: 'portfolio', label: 'Portfolio' },
-      { id: 'sec-09', chapter: 'athar', label: 'ATHAR' },
-      { id: 'sec-11', chapter: 'episodes', label: 'Map & Episodes' },
-      { id: 'sec-13', chapter: 'partnership', label: 'Partnership' },
-      { id: 'sec-15', chapter: 'closing', label: 'Next Steps' }
+      { id: 'sec-03', chapter: 'portfolio', label: 'Portfolio' },
+      { id: 'sec-08', chapter: 'athar', label: 'ATHAR' },
+      { id: 'sec-10', chapter: 'episodes', label: 'Map & Episodes' },
+      { id: 'sec-12', chapter: 'partnership', label: 'Partnership' },
+      { id: 'sec-14', chapter: 'closing', label: 'Next Steps' }
     ],
     sections: [
-      'Executive Opening',
+      'Executive Opening & Showreel',
       'Introducing ProMedia',
-      'Official ProMedia Showreel',
       'K3AB DAYR Portfolio',
       'Mohamed Elhagan',
       'The Zozat',
@@ -63,13 +61,13 @@ window.I18N_EN = {
     viewsSuffix: 'Views'
   },
   sec01: {
-    eyebrow: 'STRATEGIC MEDIA PARTNERSHIP PROPOSAL',
+    eyebrow: 'A PRESENTATION BY PROMEDIA · PREPARED FOR QATAR CHARITY',
     presentedBy: 'Presented by ProMedia',
     presentedFor: 'Prepared for Qatar Charity',
-    title: 'Strategic Media Partnership Proposal',
-    subtitle: 'An official executive digital presentation prepared by ProMedia for Qatar Charity, introducing ProMedia and its documented productions before presenting the flagship global humanitarian documentary proposal: ATHAR.',
-    ctaStart: 'Start Presentation',
-    ctaShowreel: 'Watch ProMedia Showreel',
+    title: 'STRATEGIC MEDIA PARTNERSHIP PROPOSAL',
+    subtitle: 'Presented by ProMedia to Qatar Charity — showcasing ProMedia’s official showreel, creative identity, and documented productions before introducing the flagship humanitarian documentary proposal: ATHAR.',
+    ctaStart: 'START PRESENTATION',
+    attribution: 'Presented by ProMedia.',
     note: 'This presentation is a formal partnership proposal submitted by ProMedia for review and discussion and does not imply an already approved formal partnership.'
   },
   sec02: {
@@ -84,6 +82,11 @@ window.I18N_EN = {
       { num: '04', title: 'Visual Storytelling', desc: 'Human-centered cinematography that respects dignity and places real stories at the center.' },
       { num: '05', title: 'Digital Media Experiences', desc: 'Integrated content ecosystems spanning flagship episodes, short-form reels, and digital campaigns.' },
       { num: '06', title: 'Production & Post-Production', desc: 'Editorial assembly, unified color grading, sound design, geographic mapping, and final delivery.' }
+    ],
+    photoCaptions: [
+      'Full-scale cinema field production with seasoned documentary crews',
+      'On-location documentary cinematography capturing real human moments',
+      'Post-production suites for editorial assembly and unified color grading'
     ]
   },
   sec03: {
@@ -254,6 +257,7 @@ window.I18N_EN = {
       { title: 'Refugee Support', desc: 'Dignified care, shelter, and pathways toward rebuilding futures.' },
       { title: 'Community Development', desc: 'Strengthening local infrastructure for resilient, thriving communities.' }
     ],
+    visualDisclaimer: 'Editorial Note: Supporting documentary photographs in this section are illustrative visuals for the humanitarian themes and do not depict verified Qatar Charity beneficiaries or completed projects.',
     visionTitle: 'Five Editorial Principles',
     principles: [
       { num: '01', title: 'People Before Projects', desc: 'Every story begins with the individual, their voice, and their dignity.' },
