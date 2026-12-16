@@ -1466,34 +1466,71 @@ button {
 }
 
 .world-map-stage {
-  background: #0C111C;
+  background: #080E19;
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-lg);
-  padding: 20px;
+  padding: 18px;
+  display: flex;
+  align-items: center;
+}
+
+#atharWorldMap {
+  width: 100%;
 }
 
 .world-map-svg {
   width: 100%;
   height: auto;
+  display: block;
+  direction: ltr;
+}
+
+.map-ocean {
+  fill: #0A1220;
+  stroke: rgba(255, 255, 255, 0.08);
+  stroke-width: 0.9;
+}
+
+.map-graticule {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.045);
+  stroke-width: 0.5;
 }
 
 .map-land {
-  fill: #1A2436;
-  stroke: #2A3952;
-  stroke-width: 0.8;
+  fill: #162235;
+  stroke: #243652;
+  stroke-width: 0.55;
+  transition: fill 0.25s ease, stroke 0.25s ease;
 }
 
-.map-grid-line {
-  stroke: rgba(255, 255, 255, 0.05);
-  stroke-width: 0.6;
-  stroke-dasharray: 3 4;
+.map-land--target {
+  fill: rgba(200, 163, 85, 0.26);
+  stroke: rgba(200, 163, 85, 0.65);
+  stroke-width: 0.85;
+}
+
+.map-land--target:hover {
+  fill: rgba(200, 163, 85, 0.45);
+}
+
+.map-land--active {
+  fill: rgba(138, 21, 56, 0.65);
+  stroke: #DFBF74;
+  stroke-width: 1.1;
 }
 
 .map-route-arc {
   fill: none;
-  stroke: rgba(200, 163, 85, 0.45);
-  stroke-width: 1.2;
-  stroke-dasharray: 4 4;
+  stroke: rgba(200, 163, 85, 0.34);
+  stroke-width: 1;
+  stroke-dasharray: 3.5 3.5;
+}
+
+.map-route-arc--active {
+  stroke: #DFBF74;
+  stroke-width: 1.5;
+  stroke-dasharray: none;
 }
 
 .map-pin-group {
@@ -1501,13 +1538,13 @@ button {
 }
 
 .map-pin-pulse {
-  fill: rgba(200, 163, 85, 0.25);
+  fill: rgba(200, 163, 85, 0.24);
 }
 
 .map-pin-dot {
   fill: var(--accent-gold-light);
-  stroke: #0A0E15;
-  stroke-width: 2;
+  stroke: #080E19;
+  stroke-width: 1.6;
 }
 
 .map-pin-group:hover .map-pin-dot,
@@ -1518,9 +1555,22 @@ button {
 
 .map-pin-label {
   fill: var(--ink-primary);
-  font-size: 11px;
+  font-size: 10.5px;
   font-weight: 700;
   pointer-events: none;
+  paint-order: stroke;
+  stroke: #080E19;
+  stroke-width: 3px;
+  stroke-linejoin: round;
+}
+
+.map-hub-label {
+  fill: #DFBF74;
+  font-size: 9.5px;
+  font-weight: 700;
+  paint-order: stroke;
+  stroke: #080E19;
+  stroke-width: 2.5px;
 }
 
 .country-inspector {

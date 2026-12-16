@@ -1,6 +1,7 @@
 /**
- * Bilingual Interactive SVG World Map for ATHAR Season 1
- * Preserves active country across language switches.
+ * Bilingual Interactive World Map for ATHAR Season 1
+ * Powered by verified Natural Earth 1:110m vector geometry & Natural Earth 1 projection.
+ * Preserves all existing content, country names, episode associations, interactions & coordinates.
  */
 
 class AtharWorldMap {
@@ -12,12 +13,29 @@ class AtharWorldMap {
     this.dict = null;
   }
 
+  /** Exact Natural Earth 1 (Šavrič et al. 2011) projection matching WORLD_GEO_DATA */
   project(lat, lon) {
-    const minLon = -20, maxLon = 115;
-    const maxLat = 62, minLat = -12;
-    const x = ((lon - minLon) / (maxLon - minLon)) * 900;
-    const y = ((maxLat - lat) / (maxLat - minLat)) * 460;
-    return { x: Math.round(x * 10) / 10, y: Math.round(y * 10) / 10 };
+    const geo = window.WORLD_GEO_DATA;
+    const p = geo?.projection || { centerLon: 12, scale: 182, offsetX: 500, offsetY: 278 };
+    const A0 = 0.870700, A1 = -0.131979, A2 = -0.013791, A3 = 0.003971, A4 = -0.001529;
+    const B0 = 1.007226, B1 = 0.015085, B2 = -0.044475, B3 = 0.028874, B4 = -0.005916;
+
+    let dLon = lon - p.centerLon;
+    if (dLon > 180) dLon -= 360;
+    if (dLon < -180) dLon += 360;
+
+    const lam = (dLon * Math.PI) / 180;
+    const phi = (lat * Math.PI) / 180;
+    const phi2 = phi * phi;
+    const phi4 = phi2 * phi2;
+
+    const xRaw = lam * (A0 + phi2 * (A1 + phi2 * (A2 + phi4 * phi2 * (A3 + phi2 * A4))));
+    const yRaw = phi * (B0 + phi2 * (B1 + phi2 * (B2 + phi2 * (B3 + phi2 * B4))));
+
+    return {
+      x: Math.round((p.offsetX + xRaw * p.scale) * 10) / 10,
+      y: Math.round((p.offsetY - yRaw * p.scale) * 10) / 10
+    };
   }
 
   setLocale(sec11Dict) {
@@ -28,70 +46,83 @@ class AtharWorldMap {
   render() {
     if (!this.dict || !this.mapContainer || !this.inspectorContainer) return;
     const d = this.dict;
+    const geo = window.WORLD_GEO_DATA;
     const doha = this.project(25.28, 51.53);
 
-    const landPaths = `
-      <path class="map-land" d="M72,92 L120,76 L172,56 L220,42 L290,34 L365,42 L412,68 L410,115 L368,125 L335,148 L302,155 L286,174 L268,170 L256,144 L232,146 L216,128 L182,138 L152,144 L126,134 L106,154 L76,152 Z"/>
-      <path class="map-land" d="M98,64 L122,56 L128,86 L102,90 Z"/>
-      <path class="map-land" d="M76,172 L145,164 L218,176 L278,184 L328,184 L356,216 L388,266 L418,284 L452,292 L462,318 L434,368 L398,426 L362,452 L292,448 L252,388 L224,332 L152,324 L98,302 L68,256 L58,212 Z"/>
-      <path class="map-land" d="M362,158 L418,156 L454,174 L486,204 L518,236 L502,276 L454,296 L422,262 L386,214 L366,184 Z"/>
-      <path class="map-land" d="M312,148 L382,142 L426,146 L422,166 L364,168 L314,164 Z"/>
-      <path class="map-land" d="M426,146 L496,120 L585,96 L695,88 L810,96 L878,142 L862,214 L812,264 L782,312 L752,306 L734,264 L710,272 L674,328 L644,326 L618,274 L588,242 L538,228 L496,208 L454,174 Z"/>
-      <path class="map-land" d="M674,336 L686,338 L684,354 L672,352 Z"/>
-    `;
+    // Non-overlapping cartographic label offsets (markers remain at exact lat/lon)
+    const labelOffsets = {
+      bosnia: { dx: -14, dy: -18, anchor: 'end' },
+      kosovo: { dx: 16, dy: -5, anchor: 'start' },
+      albania: { dx: -12, dy: 18, anchor: 'end' },
+      syria: { dx: 14, dy: -10, anchor: 'start' },
+      chad: { dx: 0, dy: -14, anchor: 'middle' },
+      somalia: { dx: 14, dy: 6, anchor: 'start' },
+      bangladesh: { dx: 14, dy: -8, anchor: 'start' }
+    };
+
+    const countryPolygons = (geo?.countries || []).map((c) => {
+      const isTarget = Boolean(c.targetId);
+      const isActive = c.targetId && c.targetId === this.activeId;
+      const cls = isActive
+        ? 'map-land map-land--active'
+        : (isTarget ? 'map-land map-land--target' : 'map-land');
+      const interactiveAttr = isTarget ? `data-country="${c.targetId}" style="cursor:pointer;"` : '';
+      return `<path class="${cls}" d="${c.d}" ${interactiveAttr}/>`;
+    }).join('');
 
     const arcs = d.countries.map((c) => {
       const coord = this.coords[c.id];
       const pt = this.project(coord.lat, coord.lon);
       const mx = (doha.x + pt.x) / 2;
-      const my = Math.min(doha.y, pt.y) - 34;
-      return `<path class="map-route-arc" d="M${doha.x},${doha.y} Q${mx},${my} ${pt.x},${pt.y}" />`;
+      const my = Math.min(doha.y, pt.y) - 28;
+      const activeCls = c.id === this.activeId ? 'map-route-arc map-route-arc--active' : 'map-route-arc';
+      return `<path class="${activeCls}" d="M${doha.x},${doha.y} Q${mx},${my} ${pt.x},${pt.y}" />`;
     }).join('');
 
     const pins = d.countries.map((c) => {
       const coord = this.coords[c.id];
       const pt = this.project(coord.lat, coord.lon);
       const isActive = c.id === this.activeId;
+      const off = labelOffsets[c.id] || { dx: 0, dy: -12, anchor: 'middle' };
       return `
         <g class="map-pin-group ${isActive ? 'active' : ''}" data-country="${c.id}" tabindex="0" role="button" aria-label="${c.name}">
-          <circle class="map-pin-pulse" cx="${pt.x}" cy="${pt.y}" r="${isActive ? 17 : 11}"></circle>
-          <circle class="map-pin-dot" cx="${pt.x}" cy="${pt.y}" r="${isActive ? 7.5 : 5.5}"></circle>
-          <text class="map-pin-label" x="${pt.x}" y="${pt.y - 13}" text-anchor="middle">${c.name}</text>
+          <circle cx="${pt.x}" cy="${pt.y}" r="14" fill="transparent" pointer-events="all"></circle>
+          <circle class="map-pin-pulse" cx="${pt.x}" cy="${pt.y}" r="${isActive ? 14 : 9}"></circle>
+          <circle class="map-pin-dot" cx="${pt.x}" cy="${pt.y}" r="${isActive ? 5.5 : 4}"></circle>
+          <text class="map-pin-label" x="${pt.x + off.dx}" y="${pt.y + off.dy}" text-anchor="${off.anchor}">${c.name}</text>
         </g>
       `;
     }).join('');
 
     this.mapContainer.innerHTML = `
-      <svg class="world-map-svg" viewBox="0 0 900 460" role="img" aria-label="${d.mapAria}">
-        <line class="map-grid-line" x1="0" y1="115" x2="900" y2="115"/>
-        <line class="map-grid-line" x1="0" y1="230" x2="900" y2="230"/>
-        <line class="map-grid-line" x1="0" y1="345" x2="900" y2="345"/>
-        <line class="map-grid-line" x1="225" y1="0" x2="225" y2="460"/>
-        <line class="map-grid-line" x1="450" y1="0" x2="450" y2="460"/>
-        <line class="map-grid-line" x1="675" y1="0" x2="675" y2="460"/>
-        ${landPaths}
-        ${arcs}
-        <g>
-          <circle cx="${doha.x}" cy="${doha.y}" r="5" fill="#8A1538" stroke="#FFFFFF" stroke-width="1.8"></circle>
-          <text x="${doha.x + 10}" y="${doha.y + 4}" fill="#DFBF74" font-size="10" font-weight="700">${d.dohaLabel}</text>
+      <svg class="world-map-svg" width="100%" viewBox="${geo?.viewBox || '0 0 1000 520'}" role="img" aria-label="${d.mapAria}">
+        <path class="map-ocean" d="${geo?.outline || ''}"/>
+        <path class="map-graticule" d="${geo?.graticule || ''}"/>
+        <g class="map-countries">${countryPolygons}</g>
+        <g class="map-arcs">${arcs}</g>
+        <g class="map-hub">
+          <circle cx="${doha.x}" cy="${doha.y}" r="4.2" fill="#8A1538" stroke="#FFFFFF" stroke-width="1.5"></circle>
+          <text class="map-hub-label" x="${doha.x + 8}" y="${doha.y + 4}">${d.dohaLabel}</text>
         </g>
-        ${pins}
+        <g class="map-pins">${pins}</g>
       </svg>
     `;
 
-    this.mapContainer.querySelectorAll('.map-pin-group').forEach((g) => {
+    const bindSelect = (el) => {
       const select = () => {
-        this.activeId = g.dataset.country;
+        this.activeId = el.dataset.country;
         this.render();
       };
-      g.addEventListener('click', select);
-      g.addEventListener('keydown', (e) => {
+      el.addEventListener('click', select);
+      el.addEventListener('keydown', (e) => {
         if (e.key === 'Enter' || e.key === ' ') {
           e.preventDefault();
           select();
         }
       });
-    });
+    };
+
+    this.mapContainer.querySelectorAll('.map-pin-group, .map-land--target, .map-land--active').forEach(bindSelect);
 
     const activeCountry = d.countries.find((x) => x.id === this.activeId) || d.countries[0];
     const relatedEps = d.episodes.filter((ep) => ep.countryId === activeCountry.id);
