@@ -74,18 +74,18 @@ window.I18N_EN = {
     kicker: 'INTRODUCING PROMEDIA',
     title: 'We Turn Ideas Into Experiences.',
     lead1: 'ProMedia is a creative media and production company that transforms ideas and institutional or humanitarian messages into integrated visual storytelling experiences that genuinely resonate with audiences.',
-    lead2: 'We unite creative development, field directing expertise, multi-episode program formats, and digital distribution to deliver cinematic quality from initial concept to final delivery.',
+    lead2: 'We unite creative development, field directing expertise, multi-episode program formats, and digital distribution to deliver high-grade production quality from initial concept to final delivery.',
     pillars: [
       { num: '01', title: 'Creative Development', desc: 'Originating program formats, editorial direction, and audience-focused narrative frameworks.' },
-      { num: '02', title: 'Content Production', desc: 'Full-scale documentary, social, and digital field production with cinema-grade workflows.' },
+      { num: '02', title: 'Content Production', desc: 'Full-scale documentary, social, and digital field production with professional workflows.' },
       { num: '03', title: 'Program Development', desc: 'Designing scalable multi-episode formats built for sustained seasonal and cross-platform impact.' },
-      { num: '04', title: 'Visual Storytelling', desc: 'Human-centered cinematography that respects dignity and places real stories at the center.' },
+      { num: '04', title: 'Visual Storytelling', desc: 'Human-centered visual storytelling that respects dignity and places real stories at the center.' },
       { num: '05', title: 'Digital Media Experiences', desc: 'Integrated content ecosystems spanning flagship episodes, short-form reels, and digital campaigns.' },
       { num: '06', title: 'Production & Post-Production', desc: 'Editorial assembly, unified color grading, sound design, geographic mapping, and final delivery.' }
     ],
     photoCaptions: [
-      'Full-scale cinema field production with seasoned documentary crews',
-      'On-location documentary cinematography capturing real human moments',
+      'Full-scale field production with seasoned documentary crews',
+      'On-location documentary filming capturing real human moments',
       'Post-production suites for editorial assembly and unified color grading'
     ]
   },
@@ -130,7 +130,7 @@ window.I18N_EN = {
     kicker: 'CREATIVE DIRECTION & PRODUCTION LEAD',
     title: 'MOHAMED ELHAGAN',
     role: 'Director, Artistic Producer & Content Creator · CEO & Founder of ProMedia',
-    bio1: 'An accomplished director and content creator with extensive experience in media and cinematic production alongside an academic lecturing background, blending high production craft with authentic audience engagement.',
+    bio1: 'An accomplished director and content creator with extensive experience in media production alongside an academic lecturing background, blending high production craft with authentic audience engagement.',
     bio2: 'He directs and leads the creative vision of the travel series K3AB DAYR and serves as the creator and presenter of the humanitarian social program TABSOM, reaching tens of millions organically with broad regional and international press coverage.',
     highlights: [
       { label: 'Core Roles', value: 'Creative Direction, Documentary Filmmaking & Humanitarian Hosting' },
@@ -217,11 +217,11 @@ window.I18N_EN = {
   sec08: {
     kicker: 'PROVEN PRODUCTION CAPABILITIES',
     title: 'End-to-End Execution from Concept to Impact',
-    lead: 'Backed by the field-proven track record of K3AB DAYR and TABSOM, ProMedia brings complete creative, logistical, and cinematic readiness for international documentary production.',
+    lead: 'Backed by the field-proven track record of K3AB DAYR and TABSOM, ProMedia brings complete creative, logistical, and technical readiness for international documentary production.',
     items: [
       { num: '01', title: 'Creative & Editorial Development', desc: 'Structuring compelling documentary narratives aligned with institutional and humanitarian values.' },
       { num: '02', title: 'International Field Production', desc: 'Multi-country production planning, agile film crews, and seamless on-ground coordination.' },
-      { num: '03', title: 'Cinematic Documentary Directing', desc: 'Warm, dignified visual language prioritizing real people over promotional messaging.' },
+      { num: '03', title: 'Documentary Directing', desc: 'Warm, dignified visual language prioritizing real people over promotional messaging.' },
       { num: '04', title: 'Post-Production & Visual Identity', desc: 'Precision editing, consistent color grading, licensed scoring, sound design, and map graphics.' },
       { num: '05', title: 'Multi-Platform Digital Ecosystems', desc: 'Extending flagship episodes into high-performing short-form reels, trailers, and visual stories.' },
       { num: '06', title: 'Institutional & Ethical Compliance', desc: 'Strict factual verification, informed consent, and full respect for participant dignity.' }
@@ -234,7 +234,7 @@ window.I18N_EN = {
     tagline: 'A JOURNEY THAT SHOWS THE POWER OF GOOD',
     quote: '“The world is full of stories—and we are setting out to discover the lasting impact of good within them.”',
     lead: 'A global humanitarian and development documentary program — Presented by ProMedia — Proposed Strategic Partnership with Qatar Charity.',
-    pills: ['10 Proposed Episodes', '7 Countries Across 4 Regions', 'Cinematic Documentary', 'Proposed Partnership with Qatar Charity'],
+    pills: ['10 Proposed Episodes', '7 Countries Across 4 Regions', 'Documentary Production', 'Proposed Partnership with Qatar Charity'],
     storyTitle: 'The Story Behind ATHAR',
     storyCards: [
       { title: 'Exploratory Spirit from K3AB DAYR', desc: 'Dynamic, youth-connected field storytelling that brings viewers inside real places, cultures, and communities across borders.' },
@@ -305,14 +305,14 @@ window.I18N_EN = {
     episodes: [
       { number: '01', countryId: 'albania', country: 'Albania', region: 'Europe', field: 'Economic Empowerment', format: 'From Scratch', title: 'From a Small Idea to a Source of Livelihood', concept: 'Following a family or young entrepreneur whose modest project grows into a sustainable source of income and self-reliance, replacing temporary aid with lasting dignity.', visual: 'Intimate documentary coverage of daily craft from early morning onward, transitioning from early beginnings to active production with candid workplace interviews.' },
       { number: '02', countryId: 'albania', country: 'Albania', region: 'Europe', field: 'Clean Water', format: 'Before & After', title: 'A Drop of Water.. A Beginning of Life', concept: 'Exploring how a clean water project reshapes an entire village—saving hours of daily labor, protecting family health, and restoring stability to homes and land.', visual: 'Permitted aerial context of the village paired with tactile close-ups of flowing water in daily life and authentic resident perspectives.' },
-      { number: '03', countryId: 'kosovo', country: 'Kosovo', region: 'Europe', field: 'Healthcare & Community Care', format: 'Story of a Place', title: 'One Place.. Care for Everyone', concept: 'Spending a full day inside an integrated community and healthcare center alongside local staff and beneficiaries to reveal how one hub becomes a pillar of security.', visual: 'Fluid handheld cinematography following the rhythm of the center from opening to dusk, paired with warm, privacy-respecting human portraits.' },
-      { number: '04', countryId: 'bosnia', country: 'Bosnia and Herzegovina', region: 'Europe', field: 'Community Development', format: 'The Next Dream', title: 'Returning to Life', concept: 'A portrait of a community restoring vitality and opening new horizons for younger generations through sustainable education and development initiatives.', visual: 'Warm cinematic grading highlighting Bosnia’s natural landscapes interwoven with reflective conversations about future aspirations.' },
+      { number: '03', countryId: 'kosovo', country: 'Kosovo', region: 'Europe', field: 'Healthcare & Community Care', format: 'Story of a Place', title: 'One Place.. Care for Everyone', concept: 'Spending a full day inside an integrated community and healthcare center alongside local staff and beneficiaries to reveal how one hub becomes a pillar of security.', visual: 'Fluid handheld filming following the rhythm of the center from opening to dusk, paired with warm, privacy-respecting human portraits.' },
+      { number: '04', countryId: 'bosnia', country: 'Bosnia and Herzegovina', region: 'Europe', field: 'Community Development', format: 'The Next Dream', title: 'Returning to Life', concept: 'A portrait of a community restoring vitality and opening new horizons for younger generations through sustainable education and development initiatives.', visual: 'Warm color grading highlighting Bosnia’s natural landscapes interwoven with reflective conversations about future aspirations.' },
       { number: '05', countryId: 'somalia', country: 'Somalia', region: 'Africa', field: 'Vocational Training', format: 'From Scratch', title: 'From Training to Independence', concept: 'A field journey with trainees and graduates who moved from vocational classrooms into active employment, supporting their families and contributing to their communities.', visual: 'Energetic visual pacing showcasing skilled hands inside workshops, with presenters participating firsthand alongside the protagonists.' },
       { number: '06', countryId: 'somalia', country: 'Somalia', region: 'Africa', field: 'Water & Sustainability', format: 'A Day in the Life', title: 'The Water That Reaches People', concept: 'Accompanying rural communities to document the tangible difference made by sustainable water wells, turning daily scarcity into thriving community life.', visual: 'Wide-lens environmental framing capturing scale and climate, shifting to intimate moments of relief and geographic impact maps.' },
       { number: '07', countryId: 'chad', country: 'Chad', region: 'Africa', field: 'Housing & Shelter', format: 'Behind Closed Doors', title: 'A Home.. Means Safety', concept: 'Exploring the profound emotional and social impact of developmental housing—what a permanent roof and secure door mean for children and parents.', visual: 'Natural interior light capturing quiet family moments—shared meals, children studying, evening calm—filmed with complete respect for privacy.' },
       { number: '08', countryId: 'bangladesh', country: 'Bangladesh', region: 'Asia', field: 'Education & Humanitarian Support', format: 'A Day in the Life', title: 'A New Opportunity for Life', concept: 'Inside one of the world’s most densely populated communities, documenting how education, care, and empowerment initiatives give families a real chance to reshape their future.', visual: 'Vibrant, human-centered documentary coverage moving seamlessly between neighborhood life and project spaces with natural presenter interaction.' },
       { number: '09', countryId: 'syria', country: 'Syria', region: 'Middle East', field: 'Sustainable Housing', format: 'Story of a Place', title: 'A City Building a New Beginning', concept: 'Walking through an integrated residential and service city—homes, schools, and community spaces—to tell the stories of families starting a stable new chapter.', visual: 'Architectural scale balanced with warm street-level human stories centered on stability, schooling, and continuity.' },
-      { number: '10', countryId: 'syria', country: 'Syria', region: 'Middle East', field: 'Food Security & Agriculture', format: 'Before & After', title: 'The Land Returning to Life', concept: 'Closing the season with a symbolic story of land reclamation and farmer support, where quiet fields return to harvest—proving that good grows and multiplies.', visual: 'Golden-hour cinematography over cultivated fields documenting planting and harvest, culminating in a visual thread uniting all 10 episodes.' }
+      { number: '10', countryId: 'syria', country: 'Syria', region: 'Middle East', field: 'Food Security & Agriculture', format: 'Before & After', title: 'The Land Returning to Life', concept: 'Closing the season with a symbolic story of land reclamation and farmer support, where quiet fields return to harvest—proving that good grows and multiplies.', visual: 'Golden-hour documentary filming over cultivated fields documenting planting and harvest, culminating in a visual thread uniting all 10 episodes.' }
     ]
   },
   sec12: {
@@ -327,8 +327,8 @@ window.I18N_EN = {
       { num: '05', title: 'Story of a Place', desc: 'Telling the narrative through a living landmark—a school, clinic, water well, or residential city.' },
       { num: '06', title: 'The Next Dream', desc: 'Looking beyond immediate relief to what beneficiaries aspire to build tomorrow.' }
     ],
-    directionTitle: 'Cinematic Direction & Human Connection',
-    directionLead: 'Presenters immerse naturally within local communities through exploration and genuine dialogue, supported by cinema-grade location photography, human daily details, permitted aerial footage, natural interviews, geographic maps, concise on-screen context, licensed music, and consistent color grading.',
+    directionTitle: 'Production Direction & Human Connection',
+    directionLead: 'Presenters immerse naturally within local communities through exploration and genuine dialogue, supported by professional location filming, human daily details, permitted aerial footage, natural interviews, geographic maps, concise on-screen context, licensed music, and consistent color grading.',
     dignityLabel: 'CORE EDITORIAL PRINCIPLE',
     dignityQuote: 'Respect human dignity. Never manufacture suffering for emotional impact.',
     ethicsTitle: 'Ethical Storytelling Commitments',
@@ -363,7 +363,7 @@ window.I18N_EN = {
       'Episode treatments, narrative arcs, and scripts.',
       'Story evaluation and presenter coordination.',
       'Production planning, travel, and field logistics.',
-      'Cinematography, field filming, and directing.',
+      'Field filming, production, and directing.',
       'Editing, color grading, and sound design.',
       'Geographic mapping, graphics, and visual identity.',
       'Digital content adaptation and final master delivery.'
@@ -381,9 +381,9 @@ window.I18N_EN = {
     kicker: 'DISTRIBUTION · ROADMAP · DELIVERABLES',
     title: 'One Journey — Multiple Content Experiences.',
     distCards: [
-      { value: '10', title: 'Full Flagship Episodes', desc: '12–18 minute cinematic documentary episodes.' },
+      { value: '10', title: 'Full Flagship Episodes', desc: '12–18 minute documentary production episodes.' },
       { value: '30–50', title: 'Short-Form Videos', desc: 'Vertical reels and shorts tailored for rapid social reach.' },
-      { value: '10', title: 'Episode Trailers', desc: 'Dedicated cinematic teaser for each episode launch.' },
+      { value: '10', title: 'Episode Trailers', desc: 'Dedicated promotional teaser for each episode launch.' },
       { value: '360°', title: 'Digital Visual Assets', desc: 'Documentary photography, project stories, BTS, and impact cards.' }
     ],
     platformsTitle: 'Proposed Distribution Platforms:',
