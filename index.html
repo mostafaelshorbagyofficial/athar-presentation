@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0A0E15">
+  <title>بروميديا × قطر الخيرية — أَثَر — مقترح شراكة إعلامية استراتيجية</title>
+  <link rel="icon" type="image/png" href="assets/logos/promedia-logo.png">
+
+  <!-- Optimized Bilingual Fonts: IBM Plex Sans Arabic (AR) + Plus Jakarta Sans (EN) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- FIXED EXECUTIVE NAVIGATION -->
+  <header class="pres-nav" id="presNav">
+    <div class="pres-nav-inner">
+      <div class="nav-brand">
+        <a href="#sec-01" class="nav-brand-mark" id="navBrandMark">بروميديا × أَثَر</a>
+        <span class="nav-current-label" id="navCurrentLabel"></span>
+      </div>
+
+      <nav class="nav-chapters" id="navChapters"></nav>
+
+      <div class="nav-controls">
+        <div class="lang-switcher" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn active" data-lang="ar">عربي</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <span class="nav-counter" id="navCounter">01 / 15</span>
+        <button type="button" class="nav-icon-btn" id="prevSectionBtn"><i class="fa-solid fa-arrow-up"></i></button>
+        <button type="button" class="nav-icon-btn" id="nextSectionBtn"><i class="fa-solid fa-arrow-down"></i></button>
+        <button type="button" class="nav-icon-btn" id="fullscreenBtn"><i class="fa-solid fa-expand"></i></button>
+        <button type="button" class="nav-icon-btn nav-menu-toggle" id="mobileMenuToggle"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+    <div class="nav-progress-bar" id="navProgressBar"></div>
+  </header>
+
+  <aside class="mobile-drawer" id="mobileDrawer"></aside>
+
+  <main>
+
+    <!-- 01. QATAR CHARITY × PROMEDIA OPENING -->
+    <section class="pres-section pres-section--primary opening-section" id="sec-01" data-section-num="01" data-chapter="opening">
+      <div class="container">
+        <div class="opening-stage">
+          <div class="opening-eyebrow" id="s01Eyebrow"></div>
+
+          <div class="cobrand-lockup">
+            <div class="logo-plaque">
+              <div class="logo-plaque-card">
+                <img src="assets/logos/promedia-logo.png" alt="ProMedia">
+              </div>
+              <span class="logo-plaque-caption" id="s01PresentedBy"></span>
+            </div>
+
+            <div class="cobrand-divider" aria-hidden="true"></div>
+
+            <div class="logo-plaque">
+              <div class="logo-plaque-card logo-plaque-card--dark">
+                <img src="assets/logos/qatar-charity-logo-white.png" alt="Qatar Charity">
+              </div>
+              <span class="logo-plaque-caption" id="s01PresentedFor"></span>
+            </div>
+          </div>
+
+          <h1 class="section-title" id="s01Title"></h1>
+          <p class="section-lead" style="margin:0 auto;" id="s01Subtitle"></p>
+
+          <div class="opening-actions">
+            <a href="#sec-02" class="btn-primary">
+              <span id="s01CtaStart"></span>
+              <i class="fa-solid fa-arrow-down"></i>
+            </a>
+            <a href="#sec-03" class="btn-ghost">
+              <i class="fa-solid fa-play"></i>
+              <span id="s01CtaShowreel"></span>
+            </a>
+          </div>
+
+          <p class="opening-note" id="s01Note"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. PROMEDIA INTRODUCTION -->
+    <section class="pres-section pres-section--secondary" id="sec-02" data-section-num="02" data-chapter="promedia">
+      <div class="container">
+        <div class="split-layout">
+          <div>
+            <div class="section-kicker">
+              <span class="section-kicker-num">02</span>
+              <span id="s02Kicker"></span>
+            </div>
+            <div class="promedia-brand-box">
+              <img src="assets/logos/promedia-logo.png" alt="ProMedia">
+            </div>
+            <h2 class="section-title" id="s02Title"></h2>
+            <p class="section-lead" style="margin-bottom:16px;" id="s02Lead1"></p>
+            <p class="section-lead" style="font-size:0.96rem;" id="s02Lead2"></p>
+          </div>
+          <div class="grid-2" id="s02Pillars"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. OFFICIAL PROMEDIA SHOWREEL -->
+    <section class="pres-section pres-section--primary" id="sec-03" data-section-num="03" data-chapter="showreel">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <div class="section-kicker">
+              <span class="section-kicker-num">03</span>
+              <span id="s03Kicker"></span>
+            </div>
+            <h2 class="section-title" id="s03Title"></h2>
+          </div>
+          <p class="section-lead" style="max-width:460px;" id="s03Lead"></p>
+        </div>
+        <div id="showreelPlayerMount"></div>
+      </div>
+    </section>
+
+    <!-- 04. K3AB DAYR PORTFOLIO -->
+    <section class="pres-section pres-section--secondary" id="sec-04" data-section-num="04" data-chapter="portfolio">
+      <div class="container">
+        <div class="section-kicker">
+          <span class="section-kicker-num">04</span>
+          <span id="s04Kicker"></span>
+        </div>
+
+        <article class="case-shell">
+          <div class="case-header">
+            <div class="case-identity">
+              <div class="case-logo-frame case-logo-frame--cover">
+                <img src="assets/images/k3ab-dayr/logo.jpeg" alt="K3AB DAYR">
+              </div>
+              <div>
+                <span class="case-tag" id="s04Tag"></span>
+                <h2 class="section-subtitle" style="margin:0;" id="s04Title"></h2>
+              </div>
+            </div>
+            <a href="https://k3ab-dayr-qatar.vercel.app/" target="_blank" rel="noopener noreferrer" class="social-link-btn">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span id="s04ExtLink"></span>
+            </a>
+          </div>
+
+          <div class="split-layout" style="margin-bottom:28px;">
+            <div>
+              <p class="section-lead" style="font-size:0.98rem;" id="s04Desc"></p>
+              <div class="stat-strip" id="s04Stats"></div>
+            </div>
+            <div>
+              <div style="font-size:0.82rem;font-weight:700;color:var(--accent-gold-light);margin-bottom:10px;" id="s04PlayerLabel"></div>
+              <div id="k3abPlayerMount"></div>
+            </div>
+          </div>
+
+          <h3 class="sub-block-title" id="s04GalleryTitle"></h3>
+          <p style="font-size:0.82rem;color:var(--ink-muted);" id="s04GalleryHint"></p>
+          <div class="gallery-strip" id="s04Gallery"></div>
+
+          <h3 class="sub-block-title" id="s04ReelsTitle"></h3>
+          <div class="reels-row" id="s04Reels"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 05. DEDICATED PROFILE: MOHAMED ELHAGAN -->
+    <section class="pres-section pres-section--primary" id="sec-05" data-section-num="05" data-chapter="portfolio">
+      <div class="container">
+        <div class="section-kicker">
+          <span class="section-kicker-num">05</span>
+          <span id="s05Kicker"></span>
+        </div>
+
+        <div class="profile-card-shell">
+          <div class="profile-portrait-frame js-lightbox-trigger" id="s05PortraitTrigger" data-src="assets/images/tabsom/mohamed-elhagan.jpg" data-caption="">
+            <img src="assets/images/tabsom/mohamed-elhagan.jpg" alt="Mohamed Elhagan">
+          </div>
+
+          <div>
+            <span class="profile-role-badge" id="s05Role"></span>
+            <h2 class="section-title" id="s05Title"></h2>
+            <p class="section-lead" style="font-size:0.98rem;margin-bottom:14px;" id="s05Bio1"></p>
+            <p class="section-lead" style="font-size:0.94rem;" id="s05Bio2"></p>
+
+            <div class="profile-highlights" id="s05Highlights"></div>
+
+            <div style="font-size:0.8rem;font-weight:700;color:var(--accent-gold-light);" id="s05LinksTitle"></div>
+            <div class="social-links-row">
+              <a href="https://www.instagram.com/m.ellhagan?stkn=MTY5Mm12ZHI3YzB5ag==" target="_blank" rel="noopener noreferrer" class="social-link-btn">
+                <i class="fa-brands fa-instagram"></i>
+                <span id="s05IgLabel"></span>
+              </a>
+              <a href="https://www.facebook.com/share/1Hfz4NDJFf/" target="_blank" rel="noopener noreferrer" class="social-link-btn">
+                <i class="fa-brands fa-facebook"></i>
+                <span id="s05FbLabel"></span>
+              </a>
+              <a href="https://tabsom-digital.vercel.app/" target="_blank" rel="noopener noreferrer" class="social-link-btn">
+                <i class="fa-solid fa-globe"></i>
+                <span id="s05TabsomLabel"></span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. DEDICATED PROFILE: THE ZOZAT -->
+    <section class="pres-section pres-section--secondary" id="sec-06" data-section-num="06" data-chapter="portfolio">
+      <div class="container">
+        <div class="section-kicker">
+          <span class="section-kicker-num">06</span>
+          <span id="s06Kicker"></span>
+        </div>
+
+        <div class="profile-card-shell">
+          <div class="zozat-portraits-pair">
+            <div class="zozat-portrait-card js-lightbox-trigger" id="s06MazenCard" data-src="assets/images/k3ab-dayr/mazen.jpeg" data-caption="">
+              <img src="assets/images/k3ab-dayr/mazen.jpeg" alt="Mazen">
+              <div class="zozat-portrait-meta">
+                <strong id="s06MazenName"></strong>
+                <span id="s06MazenRole"></span>
+              </div>
+            </div>
+            <div class="zozat-portrait-card js-lightbox-trigger" id="s06MoazCard" data-src="assets/images/k3ab-dayr/moaz.jpeg" data-caption="">
+              <img src="assets/images/k3ab-dayr/moaz.jpeg" alt="Moaz">
+              <div class="zozat-portrait-meta">
+                <strong id="s06MoazName"></strong>
+                <span id="s06MoazRole"></span>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <span class="profile-role-badge" id="s06Role"></span>
+            <h2 class="section-title" id="s06Title"></h2>
+            <p class="section-lead" style="font-size:0.98rem;margin-bottom:14px;" id="s06Bio1"></p>
+            <p class="section-lead" style="font-size:0.94rem;" id="s06Bio2"></p>
+
+            <div class="stat-strip" id="s06Stats"></div>
+
+            <div class="profile-highlight-row" style="margin-bottom:18px;">
+              <small id="s06AppearTitle"></small>
+              <span id="s06AppearDesc"></span>
+            </div>
+
+            <div style="font-size:0.8rem;font-weight:700;color:var(--accent-gold-light);" id="s06LinksTitle"></div>
+            <div class="social-links-row">
+              <a href="https://www.instagram.com/elzuzzat?stkn=aHRvdXJxOHMzcnB1" target="_blank" rel="noopener noreferrer" class="social-link-btn">
+                <i class="fa-brands fa-instagram"></i>
+                <span id="s06IgLabel"></span>
+              </a>
+              <a href="https://www.facebook.com/share/18ioNsVEMH/" target="_blank" rel="noopener noreferrer" class="social-link-btn">
+                <i class="fa-brands fa-facebook"></i>
+                <span id="s06FbLabel"></span>
+              </a>
+              <a href="https://k3ab-dayr-qatar.vercel.app/" target="_blank" rel="noopener noreferrer" class="social-link-btn">
+                <i class="fa-solid fa-globe"></i>
+                <span id="s06K3abLabel"></span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07. TABSOM PORTFOLIO -->
+    <section class="pres-section pres-section--primary" id="sec-07" data-section-num="07" data-chapter="portfolio">
+      <div class="container">
+        <div class="section-kicker">
+          <span class="section-kicker-num">07</span>
+          <span id="s07Kicker"></span>
+        </div>
+
+        <article class="case-shell">
+          <div class="case-header">
+            <div class="case-identity">
+              <div class="case-logo-frame">
+                <img src="assets/images/tabsom/tabsom-logo.png" alt="TABSOM">
+              </div>
+              <div>
+                <span class="case-tag" id="s07Tag"></span>
+                <h2 class="section-subtitle" style="margin:0;" id="s07Title"></h2>
+              </div>
+            </div>
+            <a href="https://tabsom-digital.vercel.app/" target="_blank" rel="noopener noreferrer" class="social-link-btn">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span id="s07ExtLink"></span>
+            </a>
+          </div>
+
+          <div class="split-layout" style="margin-bottom:28px;">
+            <div>
+              <div style="display:flex;align-items:center;gap:14px;margin-bottom:16px;">
+                <img src="assets/images/tabsom/mohamed-elhagan.jpg" alt="Mohamed Elhagan" style="width:58px;height:58px;border-radius:12px;object-fit:cover;object-position:top;">
+                <div>
+                  <strong style="display:block;font-size:0.96rem;" id="s07PresenterName"></strong>
+                  <span style="font-size:0.8rem;color:var(--ink-muted);" id="s07PresenterRole"></span>
+                </div>
+              </div>
+
+              <blockquote style="background:var(--surface-secondary);border-inline-start:3px solid var(--accent-gold);padding:16px 18px;border-radius:12px;font-size:0.92rem;color:var(--ink-secondary);margin-bottom:18px;" id="s07Quote"></blockquote>
+
+              <div style="font-size:0.78rem;font-weight:700;color:var(--accent-gold-light);margin-bottom:8px;" id="s07PdfTitle"></div>
+              <div class="stat-strip" style="margin-top:0;" id="s07PdfStats"></div>
+
+              <div style="font-size:0.78rem;font-weight:700;color:var(--accent-teal);margin:14px 0 8px;" id="s07ExcelTitle"></div>
+              <div class="stat-strip" style="margin-top:0;" id="s07ExcelStats"></div>
+
+              <div class="notice-box" id="s07SourceNote"></div>
+            </div>
+
+            <div>
+              <div style="font-size:0.82rem;font-weight:700;color:var(--accent-gold-light);margin-bottom:10px;" id="s07PlayerLabel"></div>
+              <div id="tabsomPlayerMount"></div>
+            </div>
+          </div>
+
+          <h3 class="sub-block-title" id="s07StoriesTitle"></h3>
+          <div class="gallery-strip gallery-strip--3" id="s07Stories"></div>
+
+          <h3 class="sub-block-title" id="s07PressTitle"></h3>
+          <div class="press-row" id="s07Press"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 08. PROMEDIA CAPABILITIES -->
+    <section class="pres-section pres-section--secondary" id="sec-08" data-section-num="08" data-chapter="portfolio">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">
+            <span class="section-kicker-num">08</span>
+            <span id="s08Kicker"></span>
+          </div>
+          <h2 class="section-title" id="s08Title"></h2>
+          <p class="section-lead" id="s08Lead"></p>
+        </div>
+        <div class="grid-3" id="s08Grid"></div>
+      </div>
+    </section>
+
+    <!-- 09. ATHAR INTRODUCTION -->
+    <section class="pres-section pres-section--primary" id="sec-09" data-section-num="09" data-chapter="athar">
+      <div class="container">
+        <div class="section-kicker">
+          <span class="section-kicker-num">09</span>
+          <span id="s09Kicker"></span>
+        </div>
+
+        <div class="athar-hero-box">
+          <p class="section-lead" style="margin:0 auto 20px;font-size:0.96rem;" id="s09PreTitle"></p>
+          <h2 class="athar-wordmark" id="s09Wordmark"></h2>
+          <div class="athar-tagline" id="s09Tagline"></div>
+          <p class="athar-quote" id="s09Quote"></p>
+          <p class="section-lead" style="margin:0 auto;" id="s09Lead"></p>
+          <div class="pills-row" id="s09Pills"></div>
+        </div>
+
+        <h3 class="sub-block-title" id="s09StoryTitle"></h3>
+        <div class="grid-2" id="s09StoryCards"></div>
+
+        <div class="statement-banner">
+          <span class="statement-label" id="s09StatementLabel"></span>
+          <p class="statement-text" id="s09Statement"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. ATHAR CONCEPT, VISION, FORMAT & WHY QATAR CHARITY -->
+    <section class="pres-section pres-section--secondary" id="sec-10" data-section-num="10" data-chapter="athar">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">
+            <span class="section-kicker-num">10</span>
+            <span id="s10Kicker"></span>
+          </div>
+          <h2 class="section-title" id="s10Title"></h2>
+          <p class="section-lead" id="s10Lead"></p>
+        </div>
+
+        <div class="grid-4" id="s10Fields"></div>
+
+        <h3 class="sub-block-title" id="s10VisionTitle"></h3>
+        <div class="grid-5" id="s10Principles"></div>
+
+        <h3 class="sub-block-title" id="s10FormatTitle"></h3>
+        <div class="grid-4" id="s10Format"></div>
+
+        <div class="ui-card why-qc-card">
+          <div>
+            <h3 style="font-size:1.35rem;margin-bottom:12px;" id="s10WhyQcTitle"></h3>
+            <p style="margin-bottom:14px;" id="s10WhyQcBody"></p>
+            <div class="notice-box" style="margin-top:0;" id="s10WhyQcNote"></div>
+          </div>
+          <div style="text-align:center;padding:24px;border-radius:16px;background:var(--surface-secondary);border:1px solid var(--border-subtle);">
+            <img src="assets/logos/qatar-charity-logo-white.png" alt="Qatar Charity" style="max-height:84px;margin:0 auto;object-fit:contain;">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. PROPOSED COUNTRIES & 10 EPISODES -->
+    <section class="pres-section pres-section--primary" id="sec-11" data-section-num="11" data-chapter="episodes">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">
+            <span class="section-kicker-num">11</span>
+            <span id="s11Kicker"></span>
+          </div>
+          <h2 class="section-title" id="s11Title"></h2>
+          <p class="section-lead" id="s11Lead"></p>
+        </div>
+
+        <div class="world-map-layout">
+          <div class="world-map-stage">
+            <div id="atharWorldMap"></div>
+          </div>
+          <div class="country-inspector" id="atharCountryInspector"></div>
+        </div>
+
+        <div class="notice-box" id="s11Disclaimer"></div>
+
+        <div id="episodesAnchor" style="scroll-margin-top:90px;">
+          <h3 class="sub-block-title" id="s11EpHeading"></h3>
+          <p style="font-size:0.9rem;color:var(--ink-secondary);margin-bottom:18px;" id="s11EpSub"></p>
+          <div class="episodes-filter-bar" id="episodesFilterBar"></div>
+          <div class="episodes-grid" id="episodesGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. PRODUCTION & ETHICAL APPROACH -->
+    <section class="pres-section pres-section--secondary" id="sec-12" data-section-num="12" data-chapter="athar">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">
+            <span class="section-kicker-num">12</span>
+            <span id="s12Kicker"></span>
+          </div>
+          <h2 class="section-title" id="s12Title"></h2>
+        </div>
+
+        <h3 class="sub-block-title" style="margin-top:0;" id="s12FormatsTitle"></h3>
+        <div class="grid-3" id="s12Formats"></div>
+
+        <h3 class="sub-block-title" id="s12DirectionTitle"></h3>
+        <p class="section-lead" id="s12DirectionLead"></p>
+
+        <div class="statement-banner statement-banner--burgundy">
+          <span class="statement-label" id="s12DignityLabel"></span>
+          <p class="statement-text" id="s12DignityQuote"></p>
+        </div>
+
+        <h3 class="sub-block-title" id="s12EthicsTitle"></h3>
+        <div class="grid-4" id="s12Ethics"></div>
+      </div>
+    </section>
+
+    <!-- 13. STRATEGIC PARTNERSHIP -->
+    <section class="pres-section pres-section--primary" id="sec-13" data-section-num="13" data-chapter="partnership">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">
+            <span class="section-kicker-num">13</span>
+            <span id="s13Kicker"></span>
+          </div>
+          <h2 class="section-title" id="s13Title"></h2>
+        </div>
+
+        <div class="grid-2">
+          <div class="ui-card">
+            <h3 style="color:var(--accent-gold-light);margin-bottom:16px;" id="s13QcTitle"></h3>
+            <ul class="clean-list" id="s13QcList"></ul>
+          </div>
+          <div class="ui-card">
+            <h3 style="color:var(--accent-gold-light);margin-bottom:16px;" id="s13PmTitle"></h3>
+            <ul class="clean-list" id="s13PmList"></ul>
+          </div>
+        </div>
+
+        <h3 class="sub-block-title" id="s13ValueTitle"></h3>
+        <div class="grid-5" id="s13Values"></div>
+      </div>
+    </section>
+
+    <!-- 14. DISTRIBUTION, ROADMAP & DELIVERABLES -->
+    <section class="pres-section pres-section--secondary" id="sec-14" data-section-num="14" data-chapter="partnership">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">
+            <span class="section-kicker-num">14</span>
+            <span id="s14Kicker"></span>
+          </div>
+          <h2 class="section-title" id="s14Title"></h2>
+        </div>
+
+        <div class="grid-4" id="s14DistCards"></div>
+
+        <div class="ui-card" style="margin-top:20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;">
+          <strong style="font-size:0.94rem;" id="s14PlatformsTitle"></strong>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;" id="s14Platforms"></div>
+        </div>
+
+        <h3 class="sub-block-title" id="s14RoadmapTitle"></h3>
+        <div class="grid-5" id="s14Roadmap"></div>
+        <div class="notice-box" id="s14RoadmapNote"></div>
+
+        <h3 class="sub-block-title" id="s14DelivTitle"></h3>
+        <div class="grid-2">
+          <div class="ui-card"><ul class="clean-list" id="s14Deliverables"></ul></div>
+          <div class="ui-card"><ul class="clean-list" id="s14Beyond"></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 15. NEXT STEPS & FINAL CLOSING -->
+    <section class="pres-section pres-section--primary" id="sec-15" data-section-num="15" data-chapter="closing">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">
+            <span class="section-kicker-num">15</span>
+            <span id="s15Kicker"></span>
+          </div>
+          <h2 class="section-title" id="s15Title"></h2>
+        </div>
+
+        <div class="next-steps-grid" id="s15Steps"></div>
+
+        <div class="athar-hero-box" style="margin-bottom:0;">
+          <h2 class="athar-wordmark" id="s15Wordmark"></h2>
+          <p class="athar-tagline" style="font-size:clamp(1.2rem,2.4vw,1.7rem);" id="s15Statement"></p>
+          <p class="section-lead" style="margin:0 auto 28px;" id="s15Desc"></p>
+
+          <div class="cobrand-lockup" style="margin-bottom:26px;">
+            <div class="logo-plaque-card" style="width:200px;height:90px;">
+              <img src="assets/logos/promedia-logo.png" alt="ProMedia" style="max-height:56px;">
+            </div>
+            <div class="cobrand-divider" aria-hidden="true"></div>
+            <div class="logo-plaque-card logo-plaque-card--dark" style="width:200px;height:90px;">
+              <img src="assets/logos/qatar-charity-logo-white.png" alt="Qatar Charity" style="max-height:56px;">
+            </div>
+          </div>
+
+          <p style="font-size:0.9rem;color:var(--ink-secondary);margin-bottom:10px;" id="s15Credits"></p>
+          <p style="font-size:0.96rem;font-weight:700;color:var(--accent-gold-light);margin-bottom:26px;" id="s15Cta"></p>
+
+          <a href="#sec-01" class="btn-ghost">
+            <i class="fa-solid fa-arrow-up"></i>
+            <span id="s15BackTop"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Image Lightbox -->
+  <div class="lightbox-modal" id="imageLightbox" role="dialog" aria-modal="true">
+    <button type="button" class="lightbox-close" id="lightboxClose"><i class="fa-solid fa-xmark"></i></button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="">
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <script src="js/i18n-ar.js"></script>
+  <script src="js/i18n-en.js"></script>
+  <script src="js/content.js"></script>
+  <script src="js/video-player.js"></script>
+  <script src="js/world-map.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
